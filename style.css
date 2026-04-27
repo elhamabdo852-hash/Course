@@ -1,0 +1,112 @@
+body {
+    background-color: #2b3650;
+    margin: 0;
+}
+
+.border1 {
+
+    border: solid;
+    border-radius: 20px;
+    border width: 10px;
+    height: 300px;
+    margin: 170px;
+    padding: 30px;
+}
+
+.picture {
+    position: relative;
+    margin: 40px;
+    margin-right: 9%;
+    padding: 40px;
+}
+
+.picture img {
+
+    border-radius: 20px;
+    width: 90%;
+    height: 600px;
+}
+
+.picture h1 {
+    position: absolute;
+    top: 25%;
+    left: 22%;
+    color: white;
+}
+
+.picture p {
+    position: absolute;
+    top: 35%;
+    left: 16%;
+    color: white;
+    font-size: 130%;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.course {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: absolute;
+    right: 13%;
+}
+
+@media screen {
+    max-width: 768;
+
+    .course {
+        grid-template-columns: 1fr;
+        position: static;
+    }
+}
+
+.border {
+    background-color: #f4f4ea;
+    border: solid rgb(23, 59, 118);
+    width: 300px;
+    height: 450px;
+    padding: 13px;
+    margin: 13px;
+    transition: 0.3s;
+}
+
+h1 {
+    color: white;
+}
+
+h3 {
+    color: #504097;
+    font-size: 20px;
+}
+
+p {
+    color: #edeef1;
+    font-size: 17px;
+}
+
+.text {
+    color: #0a0a0a;
+}
+
+.page {
+    display: flex;
+    padding: 20px;
+}
+
+.right {
+
+    top: 10px;
+    left: 48px;
+    padding: 70px;
+    margin: 10px;
+}
+
+video {
+    width: 900px;
+    height: 600px;
+    object-fit: cover;
+}
